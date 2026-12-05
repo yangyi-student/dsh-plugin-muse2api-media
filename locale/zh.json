@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Muse 生图与生视频",
+    "description": "用 muse2api 兼容网关生成图片和短视频：图片内联显示，视频在卡片里直接播放，参考图可直接用于改图或图生视频。包含连接配置工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

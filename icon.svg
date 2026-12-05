@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Muse media">
+  <defs>
+    <linearGradient id="muse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0b0f19"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="url(#muse)" stroke-width="1.5" opacity="0.8"/>
+  <path d="M14 44V26c0-2 2.4-3 3.8-1.6L26 32.6l8.2-8.2c1.4-1.4 3.8-0.4 3.8 1.6V44" fill="none" stroke="url(#muse)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="42" r="4.6" fill="#4f8cff"/>
+  <path d="M44 39.4v5.2l4.2-2.6z" fill="#0b0f19"/>
+</svg>

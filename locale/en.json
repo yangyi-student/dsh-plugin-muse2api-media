@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Muse image and video",
+    "description": "Generate pictures and short videos through a muse2api-compatible gateway: pictures render inline, clips play in their card, and reference images can drive editing or image-to-video. Includes a connection setup tool.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

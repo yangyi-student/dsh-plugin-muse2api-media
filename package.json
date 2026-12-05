@@ -1,0 +1,62 @@
+{
+  "name": "dsh-plugin-muse2api-media",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DeepSeek Harness bundle: Muse2api (or any OpenAI-compatible) image and video generation tools with inline chat cards.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "text-to-image",
+    "text-to-video",
+    "muse2api",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "author": "yangyi-student",
+  "homepage": "https://github.com/yangyi-student/dsh-plugin-muse2api-media#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangyi-student/dsh-plugin-muse2api-media.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yangyi-student/dsh-plugin-muse2api-media/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "test": "node --test test/manifest.test.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-tool"
+      ]
+    }
+  }
+}

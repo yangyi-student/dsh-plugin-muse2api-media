@@ -1,0 +1,26 @@
+# Adding the Muse media row to a profile patch by hand.
+#
+# Copy the `insert` block below into the `cordis.patch.yml` of the profile that
+# should carry the tools (`~/.dsh/profiles/<name>/cordis.patch.yml`), and add
+# "dsh-plugin-muse2api-media" to `dsh.profile.bundles` in that profile's
+# package.json. Restart DSH afterwards.
+#
+# Every field is optional: anything you leave out falls back to the plugin
+# defaults, then to MUSE2API_BASE_URL / MUSE2API_KEY / MUSE2API_IMAGE_MODEL /
+# MUSE2API_VIDEO_MODEL when those are set.
+
+- insert:
+    - id: muse2api-media
+      name: 'dsh-plugin-muse2api-media'
+      config:
+        # Where the gateway listens. Trailing slashes are trimmed.
+        baseUrl: http://127.0.0.1:18610
+        # Bearer token. Leave empty to run against an unauthenticated gateway,
+        # or to rely on the MUSE2API_KEY environment variable.
+        apiKey: ''
+        # Model names are passed through to the gateway verbatim.
+        imageModel: muse-image
+        videoModel: muse-video
+        # Per-call ceilings, in milliseconds.
+        imageTimeoutMs: 300000    # 5 min
+        videoTimeoutMs: 900000    # 15 min

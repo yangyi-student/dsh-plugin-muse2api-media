@@ -1,0 +1,17 @@
+# dependencies (this plugin ships none, but a linked checkout may grow some)
+node_modules/
+
+# package tarballs
+*.tgz
+
+# logs and editor noise
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local scratch: never commit a checkout of someone's gateway or a captured session
+scratch/
+*.local.json

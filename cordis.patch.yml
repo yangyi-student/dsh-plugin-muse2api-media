@@ -1,0 +1,13 @@
+# Muse2api media bundle: one Host row that registers the three Muse tools.
+# The browser half (client.js) is attached to the same row, so switching the row
+# off removes the tools and the chat cards together.
+- insert:
+    - id: muse2api-media
+      name: 'dsh-plugin-muse2api-media'
+      config:
+        baseUrl: http://127.0.0.1:18610
+        apiKey: ''
+        imageModel: muse-image
+        videoModel: muse-video
+        imageTimeoutMs: 300000
+        videoTimeoutMs: 900000
